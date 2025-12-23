@@ -1,0 +1,202 @@
+.ai-report {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 16px;
+  border: 2px solid var(--gray-200);
+  box-shadow: var(--shadow-lg);
+  transition: all var(--transition-base);
+  animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ai-report:hover {
+  box-shadow: var(--shadow-xl);
+  border-color: rgba(102, 126, 234, 0.3);
+}
+
+.ai-report-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  padding-bottom: 14px;
+  border-bottom: 2px solid transparent;
+  background: linear-gradient(white, white) padding-box,
+              linear-gradient(135deg, #667eea 0%, #764ba2 100%) border-box;
+  border-bottom: 2px solid transparent;
+  border-image: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-image-slice: 1;
+  border-width: 0 0 2px 0;
+  position: relative;
+}
+
+.ai-report-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0;
+  position: relative;
+}
+
+.ai-report-title::before {
+  content: '✨';
+  position: absolute;
+  left: -24px;
+  font-size: 0.95rem;
+  animation: sparkle 2s ease-in-out infinite;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.2) rotate(180deg);
+    opacity: 1;
+  }
+}
+
+.ai-report-date {
+  font-size: 0.75rem;
+  color: var(--gray-600);
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-weight: 500;
+}
+
+.ai-report-content {
+  margin-top: 14px;
+}
+
+.ai-report-analysis {
+  line-height: 1.7;
+  color: var(--gray-700);
+}
+
+.ai-report-paragraph {
+  margin-bottom: 10px;
+  font-size: 0.85rem;
+  color: var(--gray-700);
+  line-height: 1.6;
+}
+
+.ai-report-paragraph:last-child {
+  margin-bottom: 0;
+}
+
+.ai-report-heading {
+  font-size: 0.95rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 16px 0 10px 0;
+  padding-top: 14px;
+  border-top: 2px solid var(--gray-200);
+  position: relative;
+  padding-left: 14px;
+}
+
+.ai-report-heading::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 60%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 2px;
+}
+
+.ai-report-heading:first-of-type {
+  border-top: none;
+  padding-top: 0;
+  margin-top: 0;
+}
+
+.ai-report-list-item {
+  margin-bottom: 6px;
+  padding-left: 20px;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: var(--gray-700);
+  position: relative;
+  transition: all var(--transition-fast);
+}
+
+.ai-report-list-item::before {
+  content: '';
+  position: absolute;
+  left: 8px;
+  top: 10px;
+  width: 5px;
+  height: 5px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 50%;
+  transition: all var(--transition-fast);
+}
+
+.ai-report-list-item:hover {
+  padding-left: 22px;
+  color: var(--gray-900);
+}
+
+.ai-report-list-item:hover::before {
+  transform: scale(1.5);
+  box-shadow: 0 0 8px rgba(102, 126, 234, 0.5);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .ai-report {
+    padding: 20px 16px;
+    border-radius: 12px;
+  }
+  
+  .ai-report-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .ai-report-title {
+    font-size: 1.15rem;
+  }
+  
+  .ai-report-title::before {
+    left: -24px;
+    font-size: 1rem;
+  }
+  
+  .ai-report-date {
+    font-size: 0.75rem;
+    padding: 4px 10px;
+  }
+  
+  .ai-report-heading {
+    font-size: 1rem;
+    padding-left: 14px;
+  }
+  
+  .ai-report-list-item {
+    padding-left: 20px;
+  }
+}
