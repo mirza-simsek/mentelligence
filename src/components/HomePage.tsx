@@ -42,9 +42,6 @@ const HomePage = ({ onOpenModal, onOpenProfile }: HomePageProps) => {
             </svg>
           </button>
         </div>
-        
-        {/* Exam Slider Section - Hero ile birleşik */}
-        <ExamSlider />
       </section>
 
       {/* Features Section */}
@@ -87,6 +84,9 @@ const HomePage = ({ onOpenModal, onOpenProfile }: HomePageProps) => {
           </div>
         </div>
       </section>
+
+      {/* Exam Slider Section */}
+      <ExamSlider />
 
       {/* Learning Style Test Section */}
       <LearningStyleTest />
